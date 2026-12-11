@@ -1,0 +1,10 @@
+name = "faya"
+main = "worker/index.js"
+compatibility_date = "2026-12-06"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[ai]
+binding = "AI"
